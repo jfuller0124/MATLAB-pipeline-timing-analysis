@@ -1,0 +1,13 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB generated files
+*.mex*
+*.fig
+*.mat
+
+# OS junk
+.DS_Store
+Thumbs.db
